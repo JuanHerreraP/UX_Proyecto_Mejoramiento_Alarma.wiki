@@ -5,10 +5,19 @@
 ### 1. UX Research (Definición del Problema)
 - **Actividad**:  
   Realizaremos encuestas y entrevistas cortas para validar el problema.  
-  Las preguntas se centrarán en:  
-  - ¿Cuántas veces pospones la alarma?  
-  - ¿Qué haces justo después de apagarla?  
-  - ¿Usas alarmas para algo más que despertar?  
+  Las preguntas que se realizarán en la entrevista son:  
+  - ¿En que ciudad vives?  
+  - ¿Pudiste viajar de turismo fuera del país en este año?  
+  - ¿Además de tu casa en que lugares pasas la mayor parte del tiempo?  
+  - ¿Cómo es tu conexión de internet en casa y en los lugares que frecuentas?
+  - ¿Con cuántas personas vives actualmente?
+  - ¿Que relación tienes con ellas?
+  - ¿Como seria un día normal para ti desde que te levantas hasta que te acuestas?
+  - ¿Que es lo que más trabajo te cuesta el momento de despertarte?
+  - ¿Trabajas los fines de semana?
+  - ¿Usas alguna alarma los fines de semana?
+  - ¿Alguna vez has olvidado colocar la alarma o no te has despertado con ella?
+  - ¿Normalmente que sientes al momento en que suena tu alarma?
 - **Entregable**:  
   *Design Scope Canvas* enfocado en **"Alarma Activa"**.
 
