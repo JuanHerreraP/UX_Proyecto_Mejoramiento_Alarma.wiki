@@ -5,7 +5,8 @@
 ### 1. UX Research (Definición del Problema)
 - **Actividad**:  
   Realizaremos encuestas y entrevistas cortas para validar el problema.  
-  Las preguntas que se realizarán en la entrevista son:  
+  Las preguntas que se realizarán en la entrevista son:
+  - ¿Que edad tienes?  
   - ¿En que ciudad vives?  
   - ¿Pudiste viajar de turismo fuera del país en este año?  
   - ¿Además de tu casa en que lugares pasas la mayor parte del tiempo?  
