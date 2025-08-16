@@ -14,6 +14,7 @@
   - ¿Con cuántas personas vives actualmente?
   - ¿Que relación tienes con ellas?
   - ¿Como seria un día normal para ti desde que te levantas hasta que te acuestas?
+  - ¿Normalmente a que hora te levantas y a que hora te acuestas?
   - ¿Que es lo que más trabajo te cuesta el momento de despertarte?
   - ¿Trabajas los fines de semana?
   - ¿Usas alguna alarma los fines de semana?
